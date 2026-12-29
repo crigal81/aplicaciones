@@ -1,7 +1,7 @@
 {
  "name": "Ondario",
  "short_name": "Ondario",
- "description": "Programa tu radio por Bluetooth, desde el computador o el celular",
+ "description": "Programa tu radio por Bluetooth o por cable, desde el computador o el celular",
  "id": "./",
  "start_url": "./",
  "scope": "./",
